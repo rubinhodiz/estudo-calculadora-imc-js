@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:  100vh;
+    background-color: rgb(1, 1, 15);
+    align-items: center;
+
+}
+
+.container{
+  
+    background-color: rgb(31, 2, 58);
+    width: 360px;
+    height: 400px;
+   
+}
+#form-group{
+    margin-top: 20px;
+    margin-left: 30px;
+    color: #fff;
+}
+#form-group h2{
+    text-align: center;
+    margin-bottom: 30px;
+    
+}
+#form-group label{
+    font-size: 15px;
+}
+
+#form-group input{
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    height: 50px;
+    padding:10px;
+    font-size: 12px;
+    border: none;
+    margin: 10px 0px 15px;
+    border-radius: 3px;
+}
+.container button{
+    text-align: center;
+
+}
+#form-group button{
+ 
+    width: 140px;
+    height: 45px;
+    border-radius: 3px;
+    margin-top: 40px;
+    margin-left: 8px;
+    background-color: rgb(223, 54, 54);
+    color: #fff;
+    border: none;
+    cursor: pointer;
+  
+    ;
+}
+#form-group button[type="button"]{
+ background-color: #312d2d;
+ transition: 0.5s;
+}
+#form-group button[type="button"]:hover{
+ background-color: #5a5454;
+}
+
+#form-group button:hover{
+    background-color: rgb(184, 5, 5);
+}
+
+#form-group input:focus{
+    border: 1px solid rgb(224, 77, 77);
+   
+}
